@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Congratulations  🎓</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;600&display=swap');
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(to right, #3a1c71, #d76d77, #ffaf7b);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.1);
+      border: 2px solid rgba(255, 255, 255, 0.3);
+      backdrop-filter: blur(10px);
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+      text-align: center;
+      max-width: 600px;
+      width: 90%;
+      animation: fadeIn 1.5s ease-in-out;
+      position: relative;
+      z-index: 2;
+    }
+
+    h1 {
+      font-family: 'Pacifico', cursive;
+      font-size: 2em;
+      margin-bottom: 0.3em;
+      animation: bounce 2s infinite;
+    }
+
+    .emoji {
+      font-size: 3em;
+      animation: spin 4s linear infinite;
+      display: inline-block;
+    }
+
+    video {
+      width: 90%;
+      height: auto;
+      max-height: 50vh;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+      margin-top: 15px;
+    }
+
+    .msg {
+      margin-top: 1em;
+      font-size: 1em;
+      line-height: 1.6em;
+      font-style: italic;
+      color: #ffe4f2;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes spin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    @keyframes bounce {
+      0%, 20%, 50%, 80%, 100% {transform: translateY(0);} 
+      40% {transform: translateY(-15px);} 
+      60% {transform: translateY(-7px);} 
+    }
+
+    .confetti {
+      position: absolute;
+      width: 10px;
+      height: 10px;
+      top: -10px;
+      animation: fall linear forwards;
+    }
+
+    @keyframes fall {
+      to {
+        transform: translateY(100vh) rotate(360deg);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="emoji">🎓</div>
+    <h1>Congratulations 💖</h1>
+
+    <!-- Responsive Video -->
+    <video controls>
+  <source src="video.mp4.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
+
+
+    <div class="msg">
+      Hey Pratik 😍,<br><br>
+      Finally,At 8:09 PM, you officially held your postgraduate degree in your hands 🎓💫. 
+      Omg, my smartiee, all your hard work, late-night studies, and little stress 
+      moments have finally turned into this shining success 🌟🥳. 
+      I’m sooo proud of you, my brilliant star ⭐💖!<br><br>
+      Today is not just a certificate moment; it’s a whole celebration of your dreams 
+      coming true 🥰💐. Keep shining, keep smiling, and let the world see how amazing 
+      Mr. Postgraduate Pratik is! 🌈✨ Sending you the biggest hug and a pink heart 
+      just for you 💖🌸💖.<br><br>
+      Always your biggest cheerleader,<br>
+      Love, K💕
+    </div>
+  </div>
+
+  <script>
+    for (let i = 0; i < 100; i++) {
+      const confetti = document.createElement('div');
+      confetti.classList.add('confetti');
+      confetti.style.backgroundColor = `hsl(${Math.random() * 360}, 100%, 50%)`;
+      confetti.style.left = Math.random() * 100 + 'vw';
+      confetti.style.animationDuration = Math.random() * 3 + 2 + 's';
+      confetti.style.opacity = Math.random();
+      confetti.style.transform = `rotate(${Math.random() * 360}deg)`;
+      document.body.appendChild(confetti);
+    }
+  </script>
+</body>
+</html>
